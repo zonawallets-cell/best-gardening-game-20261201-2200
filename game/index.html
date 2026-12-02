@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunnypatch Garden — a year in the garden</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
+<style>
+  html, body { margin: 0; padding: 0; background: #1d2b1f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { line-height: 0; }
+  canvas { width: min(1280px, 100vw); height: auto; display: block; background: #7ec850;
+    box-shadow: 0 0 0 4px #2c4a2e, 0 12px 40px rgba(0,0,0,.5); border-radius: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
